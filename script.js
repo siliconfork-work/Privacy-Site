@@ -3,7 +3,7 @@ const CONFIG = {
   companyName: "Uniconnect Tv Remote",
   appName: "UniConnect",
   contactEmail: "siliconfork@gmail.com",
-  effectiveDate: "2026-12-15" // Format: YYYY-MM-DD
+  effectiveDate: "2026-12-16" // Format: YYYY-MM-DD
 };
 
 document.addEventListener("DOMContentLoaded", function () {
