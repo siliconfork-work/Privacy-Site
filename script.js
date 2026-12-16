@@ -1,6 +1,6 @@
 // Edit only this block before deploying.
 const CONFIG = {
-  companyName: "Silicon Fork",
+  companyName: "Uniconnect Tv Remote",
   appName: "UniConnect",
   contactEmail: "siliconfork@gmail.com",
   effectiveDate: "2026-12-15" // Format: YYYY-MM-DD
